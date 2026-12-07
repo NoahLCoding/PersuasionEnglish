@@ -61,12 +61,12 @@ export const startPaths: StartPath[] = [
       },
       {
         name: "Major League Hacking",
-        detail: "Student hackathons. Check age and eligibility for each event.",
+        detail: "Student hackathons.",
         url: "https://www.mlh.io",
       },
       {
         name: "freeCodeCamp forum",
-        detail: "Ask questions in a public forum with a code of conduct.",
+        detail: "Ask questions in a public forum.",
         url: "https://forum.freecodecamp.org/",
       },
     ],

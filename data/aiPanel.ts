@@ -53,32 +53,26 @@ export const aiQuestions: AiQuestion[] = [
     id: "environment",
     question: "What about the environment?",
     answer:
-      "It’s a real concern. Some per-prompt numbers get exaggerated, but total demand is growing.",
+      "It’s a real concern. Some numbers get exaggerated, but total demand is growing.",
     facts: [
       {
-        label: "Fair concern",
-        text: "The International Energy Agency reports that data-centre electricity use grew 17% in 2025, with AI-focused data centres up about 50%. It projects roughly 485 TWh in 2025 rising to about 950 TWh by 2030, around 3% of global electricity.",
-        sourceIds: ["S8b"],
-      },
-      {
-        label: "Context",
         text: "An earlier IEA report found data centres drive roughly one-tenth of global electricity demand growth to 2030, less than industrial motors, air conditioning or electric vehicles, but the impact is concentrated in a few places.",
         sourceIds: ["S8"],
       },
       {
-        label: "Per prompt",
-        text: "Google reported that its median Gemini text prompt used about 0.24 Wh of energy and roughly five drops of water.",
-        sourceIds: ["S10"],
-        caveat: "Company-reported and cited through a secondary source (verify). Treat it as one data point.",
+        text: "The International Energy Agency reports that data-centre electricity use grew 17% in 2025, with AI-focused data centres up about 50%. It projects roughly 485 TWh in 2025 rising to about 950 TWh by 2030, around 3% of global electricity.",
+        sourceIds: ["S8b"],
       },
       {
-        label: "Still being worked out",
+        text: "Google reported that its median Gemini text prompt used about 0.24 Wh of energy and roughly five drops of water.",
+        sourceIds: ["S10"],
+      },
+      {
         text: "A UN University report covered by the AP says data centres’ footprint rivals large countries and calls for standardized reporting. Companies mostly don’t publish AI-specific energy and water numbers, and rules are still being developed.",
         sourceIds: ["S9"],
       },
       {
-        label: "Your choice",
-        text: "You control how much you use AI, and coding doesn’t require it. Among developers who learned to code in the past year, documentation (68%), online resources (59%) and Stack Overflow (51%) were the most-used learning resources.",
+        text: "You control how much you use AI. Among developers who learned to code in the past year, documentation (68%), online resources (59%) and Stack Overflow (51%) were the most-used learning resources.",
         sourceIds: ["S4"],
       },
     ],
